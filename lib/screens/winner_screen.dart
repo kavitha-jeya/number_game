@@ -58,6 +58,8 @@ class WinnerScreen extends StatelessWidget {
                       const Divider(),
                       _buildStatRow('Attempts Used', '${gameModel.attempts}', Colors.orange),
                       const Divider(),
+                      _buildStatRow('Total Score', '${gameModel.score}', Colors.amber.shade700),
+                      const Divider(),
                       _buildStatRow('Level', '${gameModel.level}', Colors.blue),
                     ],
                   ),

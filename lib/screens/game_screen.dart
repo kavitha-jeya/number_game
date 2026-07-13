@@ -87,12 +87,25 @@ class _GameScreenState extends State<GameScreen> {
                             color: Colors.white,
                           ),
                         ),
-                        Text(
-                          'Attempts: ${game.attempts}',
-                          style: const TextStyle(
-                            fontSize: 18,
-                            color: Colors.white70,
-                          ),
+                        Column(
+                          crossAxisAlignment: CrossAxisAlignment.end,
+                          children: [
+                            Text(
+                              'Score: ${game.score}',
+                              style: const TextStyle(
+                                fontSize: 18,
+                                fontWeight: FontWeight.bold,
+                                color: Colors.amberAccent,
+                              ),
+                            ),
+                            Text(
+                              'Attempts: ${game.attempts}',
+                              style: const TextStyle(
+                                fontSize: 16,
+                                color: Colors.white70,
+                              ),
+                            ),
+                          ],
                         ),
                       ],
                     ),

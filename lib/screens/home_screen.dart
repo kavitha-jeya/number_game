@@ -79,7 +79,7 @@ class HomeScreen extends StatelessWidget {
 
   void _startGame(BuildContext context, int level) {
     // Start game in model and navigate
-    context.read<GameModel>().startGame(level);
+    context.read<GameModel>().startGame(level, resetScore: true);
     Navigator.push(
       context,
       MaterialPageRoute(builder: (_) => const GameScreen()),
